@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio DOM</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="buttons">
+            <button class="btn active" data-filter="all">Todos</button>
+            <button class="btn" data-filter="nature">Naturaleza</button>
+            <button class="btn" id="btne" data-filter="city">Ciudad</button>
+        </div>
+
+        <div class="gallery">
+            <div class="image-card" data-category="nature">🌲 Bosque</div>
+            <div class="image-card" data-category="city">🏙️ Edificio</div>
+            <div class="image-card" data-category="nature">🌊 Río</div>
+            <div class="image-card" data-category="city">🚗 Calle</div>
+            <div class="image-card" data-category="nature">🏔️ Montaña</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
